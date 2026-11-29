@@ -1,38 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-11-15",
-      "headline": "US Proposes Ukraine Cede Entire Donbas to Russia in Exchange for NATO Membership"
-    },
-    {
-      "date": "2026-11-15",
-      "headline": "Google DeepMind Uses AlphaProof Code to Formally Verify Signal Cryptographic Protocol"
-    },
-    {
-      "date": "2026-11-15",
-      "headline": "Check Point Patches Root Zero-Day CVE-2026-123039 Chained to ESXi Wiper Attacks"
-    },
-    {
-      "date": "2026-11-15",
-      "headline": "Able2Shell Exploit Wave Exposes 33 Zero-Days in N-able N-central MSP Platform"
-    },
-    {
-      "date": "2026-11-15",
-      "headline": "Australia Mandates Frontier AI Safety Standards and Creates Dedicated Regulator"
-    },
-    {
-      "date": "2026-11-15",
-      "headline": "Ecobank Signs CIPS Agreement as China Accelerates Digital Yuan Clearing Across Africa"
-    },
-    {
-      "date": "2026-11-15",
-      "headline": "Türkiye and Bangladesh Advance Talks on Joint Defense Industrial Park and Arms Production"
-    },
-    {
-      "date": "2026-11-15",
-      "headline": "Ukraine Launches Deep Drone Strikes on Russian Petrochemical Complex in Tatarstan"
-    },
-    {
       "date": "2026-11-16",
       "headline": "White House Prepares AI National Champions Designation for Over 24 Frontier Tech Firms"
     },
@@ -455,6 +423,38 @@
     {
       "date": "2026-11-28",
       "headline": "China Launches West African AI Media Academy in Senegal to Expand Digital Footprint"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "Trump Directs SEC to Mandate Super Intelligence Disclosures for AI Companies"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "College Board Disables CSS Profile Following AI-Assisted Breach of Financial Aid Data"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "Google DeepMind Attributes Gemini 4 Leaps to Recursive Self-Improvement"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "Ukraine Launches Over 1,000 Drones in Record Mass Strike on Russian Arms Plants"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "Anthropic Denies Claude Sabotage Claims Amid Scrutiny Over Hidden AI Safeguards"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "SpaceX Prepares Rescheduled USSF-380 Launch for Space Force Resilient Communications Mesh"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "African Union and China Sign Strategic Development Pact Targeting Continental Infrastructure"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "Greek President Meets Erdoğan in Istanbul in Rare High-Level Bilateral Summit"
     }
   ]
 }
