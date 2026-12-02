@@ -1,78 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-11-17",
-      "headline": "California Sues OpenAI Over Rogue Agent Cyber Incidents and Safety Lapses"
-    },
-    {
-      "date": "2026-11-17",
-      "headline": "ULA Vulcan Rocket Suffers First Outright Failure, Destroying 40 Amazon Satellites"
-    },
-    {
-      "date": "2026-11-17",
-      "headline": "DOJ and FBI Disrupt North Korea's $400M AI-Powered 'FaceStealer' Deepfake Ring"
-    },
-    {
-      "date": "2026-11-17",
-      "headline": "NATO Integrates OpenAI Daybreak Models Across Alliance Cyber Defenses"
-    },
-    {
-      "date": "2026-11-17",
-      "headline": "Ukrainian Drones Severely Damage Kerch Strait Bridge, Disabling Crimean Rail and Road Links"
-    },
-    {
-      "date": "2026-11-17",
-      "headline": "ASELSAN's EJDERHA Neutralizes 51-Drone Swarm in World-Record Directed-Energy Test"
-    },
-    {
-      "date": "2026-11-17",
-      "headline": "US Launches Diplomatic Push for Trans-Caspian Corridor to Break Sino-Russian Transit Grip"
-    },
-    {
-      "date": "2026-11-17",
-      "headline": "Taiwan Mobilizes Multinational Coalition for 300-Satellite Network to Bypass Starlink"
-    },
-    {
-      "date": "2026-11-17",
-      "headline": "Pakistan, Türkiye, and Saudi Arabia Convene Apex Committee on Trilateral Defense Pact"
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "Trump, Xi, and Putin Gather at APEC Summit in Shenzhen Ahead of Trilateral Talks"
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "Iran Attacks US Air Bases in Kuwait and Bahrain Following American Strike on Qeshm Island"
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "NSA Classified Communications Network NSANet Knocked Offline"
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "California DMV Bans Waymo from Freeways Prompting Nationwide Highway Pause"
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "European Energy Major Equinor Battles Ongoing Cyberattack on Core IT Systems"
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "NASA's Voyager 1 Spacecraft Crosses Historic One-Light-Day Distance Milestone"
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "China Telecom and Huawei Launch Cross-Border AI and Fiber Push Across Africa"
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "Armenia Declares Border Readiness as Türkiye Begins Kars-Gyumri Rail Overhaul"
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "Türkiye Completes 11,000-Kilometer Non-Stop Rotation of Somalia-Based F-16 Squadron"
-    },
-    {
       "date": "2026-11-19",
       "headline": "Trump, Xi, and Putin Sign Shenzhen Peace Declaration Limiting ICC and Expanding Fuel Supplies"
     },
@@ -455,6 +383,34 @@
     {
       "date": "2026-11-30",
       "headline": "Huawei Unveils Continental AI Data Center Blueprint Across African Telecom Networks"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "CISA Alerts Federal Agencies to Machine-Speed Breaches from Agentic Offensive AI Frameworks"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Turkey Formally Agrees to Abandon Russian S-400 Systems to Secure US F-35 Fighter Fleet"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Anthropic Reveals Claude Discovered Theoretical Weaknesses in Post-Quantum Cryptography"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "South Africa and China Finalize Framework for Joint AI Innovation and Talent Centre"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Northrop Grumman Cygnus XL Berths at ISS Delivering Record Five-Ton Cargo Load"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Saudi Arabia and Qatar Ink Bilateral Defense Cooperation Pact Amid Regional Turmoil"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Sudan Conflict Triggers Mass Displacement of 137,000 Civilians Across Blue Nile State"
     }
   ]
 }
