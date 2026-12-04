@@ -1,42 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-11-20",
-      "headline": "US Enacts Unprecedented Global Export Controls on Remote AI Chip and Cloud Access"
-    },
-    {
-      "date": "2026-11-20",
-      "headline": "Danish Parliament Unanimously Ratifies Greenland Defense Pact with United States"
-    },
-    {
-      "date": "2026-11-20",
-      "headline": "Nvidia Board Rebuffs Huang Return Following National Security Resignation"
-    },
-    {
-      "date": "2026-11-20",
-      "headline": "Russian Ballistic Barrage Damages Three Major Dnipro River Bridges in Kyiv"
-    },
-    {
-      "date": "2026-11-20",
-      "headline": "United Kingdom and European Union Conclude Comprehensive Post-Brexit Reset Deal"
-    },
-    {
-      "date": "2026-11-20",
-      "headline": "NATO and South Korea Inaugurate STARLIFT Military Space Launch Initiative"
-    },
-    {
-      "date": "2026-11-20",
-      "headline": "CISA Issues Emergency Directive Over Actively Exploited REDCap and Axis Flaws"
-    },
-    {
-      "date": "2026-11-20",
-      "headline": "Türkiye Centralizes Domestic Digital Regulation and Lawful Wiretaps Under Presidency"
-    },
-    {
-      "date": "2026-11-20",
-      "headline": "United States Accelerates West African Wireless Push to Counter Huawei"
-    },
-    {
       "date": "2026-11-21",
       "headline": "Russian Munitions Crash on Polish Soil Triggering NATO Alert and Fighter Scramble"
     },
@@ -407,6 +371,34 @@
     {
       "date": "2026-12-03",
       "headline": "Türkiye's National Security Council Mobilizes Border Security as Syrian Lines Collapse"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Syrian Rebels Capture Damascus as Bashar al-Assad Flees to Moscow"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Google Unveils Willow Quantum Chip Demonstrating Exponential Error Reduction"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Israel Crosses Syrian Buffer Zone and Strikes Strategic Military Arsenals"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "French Government Collapses After Michel Barnier Ousted in Landmark No-Confidence Vote"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Turkish-Backed Forces Seize Tel Rifaat and Manbij Under Operation Dawn of Freedom"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Romania Annuls Presidential Election Over Coordinated Russian Cyber Infiltration"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "South Korean President Yoon Survives Impeachment Vote Following Ruling Party Boycott"
     }
   ]
 }
