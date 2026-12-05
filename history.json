@@ -1,42 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-11-21",
-      "headline": "Russian Munitions Crash on Polish Soil Triggering NATO Alert and Fighter Scramble"
-    },
-    {
-      "date": "2026-11-21",
-      "headline": "Broadcom Patches Critical VMware vCenter Zero-Day Exploited by State Hackers"
-    },
-    {
-      "date": "2026-11-21",
-      "headline": "Anthropic Debuts at Historic $81 Billion Valuation and Claims AI Solved Riemann Hypothesis"
-    },
-    {
-      "date": "2026-11-21",
-      "headline": "Chinese Entities Industrialize AI Model Distillation to Bypass US Chip Restrictions"
-    },
-    {
-      "date": "2026-11-21",
-      "headline": "Türkiye Proposes Joint Warship Co-Production With Egypt Under MILGEM Program"
-    },
-    {
-      "date": "2026-11-21",
-      "headline": "Vodacom and Huawei Validate Africa's First U6GHz 5G-Advanced Wireless Architecture"
-    },
-    {
-      "date": "2026-11-21",
-      "headline": "CISA Adds Exploited Puppet Enterprise Remote Code Execution Flaw to KEV Catalog"
-    },
-    {
-      "date": "2026-11-21",
-      "headline": "NASA Unveils 2028 Nuclear Flight Test Roadmap and Fission Reactor for Lunar Base"
-    },
-    {
-      "date": "2026-11-21",
-      "headline": "APEC Leaders Adopt 2027–2030 Trade Digitalization Cooperation Framework in Shenzhen"
-    },
-    {
       "date": "2026-11-22",
       "headline": "House Committee Discloses US Approved Export of 879,000 Advanced AI Chips to China"
     },
@@ -399,6 +363,42 @@
     {
       "date": "2026-12-04",
       "headline": "South Korean President Yoon Survives Impeachment Vote Following Ruling Party Boycott"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "China Deploys Largest Naval and Air Armada Around Taiwan Since 1996"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "US Military Strikes Over 75 ISIS Targets Across Syria to Prevent Terrorist Resurgence"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Apple Launches iOS 18.2 Integrating OpenAI ChatGPT Across Hundreds of Millions of Devices"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "South Korean Authorities Ban President Yoon from Travel as Police Raid Presidential Complex"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Syria Appoints Caretaker Prime Minister Mohammed al-Bashir to Direct State Transition"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "OpenAI Publicly Releases Sora Generative Video Tool to Paid Subscribers"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Russia Solicits Turkish Diplomatic Support to Facilitate Military Evacuation from Syria"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Critical Cleo File Transfer Vulnerability Exploited in Active Corporate Ransomware Wave"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "China Mobile International and Telecom Egypt Sign Strategic Subsea Cable Agreement"
     }
   ]
 }
