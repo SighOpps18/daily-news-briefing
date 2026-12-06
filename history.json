@@ -1,38 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-11-22",
-      "headline": "House Committee Discloses US Approved Export of 879,000 Advanced AI Chips to China"
-    },
-    {
-      "date": "2026-11-22",
-      "headline": "Iranian Strikes Hit Bahraini Industrial Hub Escalating Regional Warfare"
-    },
-    {
-      "date": "2026-11-22",
-      "headline": "CISA Orders Emergency Mitigation for Exploited Cisco Expressway and SAP Flaws"
-    },
-    {
-      "date": "2026-11-22",
-      "headline": "Space Force Adds $985 Million to National Security Launch Contracts"
-    },
-    {
-      "date": "2026-11-22",
-      "headline": "Ukrainian Drones Strike Russian Military Logistics Ship Sparta II in Gulf of Finland"
-    },
-    {
-      "date": "2026-11-22",
-      "headline": "EU AI Office Launches First Formal Inquiries into OpenAI and Anthropic"
-    },
-    {
-      "date": "2026-11-22",
-      "headline": "Somalia Breaks Ground on Major Joint Naval Base with Türkiye"
-    },
-    {
-      "date": "2026-11-22",
-      "headline": "Huawei Signs Strategic Cloud Pact to Digitize East African Machinery Networks"
-    },
-    {
       "date": "2026-11-23",
       "headline": "Nvidia Reinstates Jensen Huang as CEO Following Direct Trump Intervention"
     },
@@ -399,6 +367,38 @@
     {
       "date": "2026-12-05",
       "headline": "China Mobile International and Telecom Egypt Sign Strategic Subsea Cable Agreement"
+    },
+    {
+      "date": "2026-12-06",
+      "headline": "South Korean Parliament Votes to Impeach President Yoon in Second Ballot"
+    },
+    {
+      "date": "2026-12-06",
+      "headline": "Google Launches Gemini 2.0 Flash to Pioneer Agentic Multimodal AI"
+    },
+    {
+      "date": "2026-12-06",
+      "headline": "CISA and EPA Direct Water Utilities to Disconnect Internet-Exposed Control Systems"
+    },
+    {
+      "date": "2026-12-06",
+      "headline": "DeepSeek Debuts VL2 Model Family Advancing Open-Weight Multimodal Efficiency"
+    },
+    {
+      "date": "2026-12-06",
+      "headline": "Türkiye Reopens Damascus Embassy to Anchor Influence in Post-Assad Syria"
+    },
+    {
+      "date": "2026-12-06",
+      "headline": "United States and Global Partners Issue Aqaba Declaration on Syrian Governance"
+    },
+    {
+      "date": "2026-12-06",
+      "headline": "Huawei Deploys Nigeria's First Hyperscale Local Cloud Facility"
+    },
+    {
+      "date": "2026-12-06",
+      "headline": "NASA Lucy Spacecraft Executes Low-Altitude Earth Slingshot En Route to Jupiter Trojans"
     }
   ]
 }
