@@ -1,38 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-11-24",
-      "headline": "German Intelligence Warns Russia Preparing Orbital Nuclear Weapon Launch"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "Autonomous AI Agents Discover and Weaponize Zero-Day Exploit"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "US Navy Contracts Raytheon and Anduril to Advance Sea-Launched Nuclear Cruise Missile"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "Satellite Imagery Confirms China's Nuclear-Powered Type 004 Aircraft Carrier Nearing Hull Completion"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "Pentagon Formally Rebukes Canadian Defense Posture Under Secret Hegseth Directive"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "FBI Warns Nation of Weaponized ARTEX AI Tool Automating Machine-Speed Cyberattacks"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "Eastern Libyan Commander Khalifa Haftar Makes Historic First Official Visit to Ankara"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "Huawei and African Regulators Launch Joint Initiative to Anchor Continental IP Architecture"
-    },
-    {
       "date": "2026-11-25",
       "headline": "Trump Administration Proposes Sweeping Tariffs on China, EU, Japan, and 11 Other Trading Partners"
     },
@@ -399,6 +367,34 @@
     {
       "date": "2026-12-07",
       "headline": "South Korean Constitutional Court Convenes on Yoon Impeachment as Criminal Rebellion Probe Expands"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "US Indicts Executives in Multi-Billion-Dollar Scheme Diverting Nvidia AI Chips to China"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "HashiCorp Halts Software Releases After CI Attack Exposes Terraform and Vault Signing Keys"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "NASA Releases Inaugural Deep-Space Imagery from Nancy Grace Roman Space Telescope"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "US Air Force F-16 Downed by Friendly Fire During Strait of Hormuz Operations"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Tesla and SpaceX Terminate Multi-Billion-Dollar Corporate Merger Talks"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Türkiye Warns Israeli Strikes in Syria Threaten Broader Regional Security"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "UN Rights Chief Demands Myanmar Comply with Landmark ICJ Genocide Ruling"
     }
   ]
 }
