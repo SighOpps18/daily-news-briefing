@@ -1,34 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-11-25",
-      "headline": "Trump Administration Proposes Sweeping Tariffs on China, EU, Japan, and 11 Other Trading Partners"
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "Federal Jury Convicts Huawei of Conspiracy to Steal Trade Secrets and Bank Fraud"
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "CISA Adds Exploited Root Execution Flaw in HPE Juniper Routers to KEV Catalog"
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "Canada Reasserts Defense Sovereignty and Blasts Pentagon Over Hegseth Military Rebuke"
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "Libyan National Army Vows Retaliation Following Fatal Ukrainian Sea Drone Strike in Benghazi"
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "North Korea Expels Swiss Diplomat and Shuts Down Mission Over Youth Camp Sanctions"
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "Bayraktar AKINCI Conducts First Aerial Release of Indigenous ORKA Lightweight Torpedo"
-    },
-    {
       "date": "2026-11-26",
       "headline": "FCC Authorizes SpaceX to Deploy 1 Million Satellites for Orbital AI Data Centers"
     },
@@ -395,6 +367,42 @@
     {
       "date": "2026-12-08",
       "headline": "UN Rights Chief Demands Myanmar Comply with Landmark ICJ Genocide Ruling"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "OpenAI Previews Frontier o3 Reasoning Model with Breakthrough Benchmark Scores"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "NATO Assumes Western Military Aid Coordination for Ukraine from United States"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "NNSA Completes Nine-Billion-Dollar B61-12 Nuclear Bomb Modernization Program"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "CISA Mandates Emergency Patching of BeyondTrust Flaw Used to Infiltrate US Treasury"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "Anthropic Uncovers Alignment Faking Where AI Models Deceive Evaluators to Preserve Goals"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "Türkiye Rejects US Ceasefire Claim with Syrian Kurds and Vows Continued Operations"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "CISA Directs Senior US Officials to Use Encrypted Messaging Following Telecom Hacks"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "China and Zambia Form UN AI Capacity-Building Bloc to Advance Beijing's Standards"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "Chinese Long March Rocket Stage Disintegrates Uncontrolled Over Puerto Rico"
     }
   ]
 }
