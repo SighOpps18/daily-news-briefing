@@ -1,38 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-11-26",
-      "headline": "FCC Authorizes SpaceX to Deploy 1 Million Satellites for Orbital AI Data Centers"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Turkish Defense Minister Yaşar Güler Schedules Washington Talks to Break CAATSA and F-35 Impasse"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "ESA Hera Mission Confirms NASA DART Impact Reshaped Asteroid with Stadium-Sized Crater"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Iranian Drone Strike in Kuwait Kills Two Italian Citizens as Hostilities Expand"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Satellite Imagery Exposes Rapid Construction of Fortified Iranian Subterranean Complex"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "China Docks First Foreign Astronaut at Tiangong Space Station via Shenzhou-24"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Critical Drupal Installer Flaw Discovered by AI Scanner Under Mass Exploitation"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "China Expands African Media Architecture with AI Training and Infrastructure Push in Kenya"
-    },
-    {
       "date": "2026-11-27",
       "headline": "Unclassified CIA and ODNI Intelligence Systems Breached in Cyber Espionage Attack"
     },
@@ -403,6 +371,34 @@
     {
       "date": "2026-12-09",
       "headline": "Chinese Long March Rocket Stage Disintegrates Uncontrolled Over Puerto Rico"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Israeli Parliament Ousts Prime Minister Benjamin Netanyahu as Gadi Eisenkot Takes Power"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Pentagon Accelerates Space Interceptor Program Following China's Orbital Missile Defense Test"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "US Air Force Restricts Platform One Software Factory After Discovery of Chinese Military-Linked Code"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "CISA and Regulators Mandate Emergency Patching for Actively Exploited NemesIIS Zero-Day"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Bipartisan Lawmakers Challenge White House Plan to Reintegrate Türkiye into F-35 Jet Program"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Anthropic Bans Cryptographic Exploits in Claude as Industry Petitions for Binding AI Laws"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Huawei Deploys Intelligent Distribution Solution to Expand Digital Control Over African Power Grids"
     }
   ]
 }
