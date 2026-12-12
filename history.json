@@ -1,42 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-11-27",
-      "headline": "Unclassified CIA and ODNI Intelligence Systems Breached in Cyber Espionage Attack"
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Ukraine Shoots Down Russian Jet Drone with Blysk Laser in First Combat Interception"
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Houthi Missile Barrage Strikes Riyadh Financial District as International Airlines Halt Flights"
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Poland Moves to Establish Border Air Defense Zone After Russian Jet Drone Incursion"
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "CISA Adds 10 Actively Exploited Flaws Across Mitel, Danfoss, and Xen Systems to KEV Catalog"
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Turkish Intelligence Dismantles Foreign Spy Ring Mapping Defense Firm Wi-Fi Networks"
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Sakana AI Unveils Namazu Small Reasoning Model Outperforming 120-Billion Parameter Systems"
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "AXIAN Digibank Taps Huawei to Deploy AI-Driven Mobile Money Infrastructure Across Africa"
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "RSF Drone Swarm Strikes Sudan's Blue Nile Cities and Power Grid Killing 19 Civilians"
-    },
-    {
       "date": "2026-11-28",
       "headline": "Hackers Infiltrate US Air Force Flagship Cloud One Platform Exposing Sensitive Defense Data"
     },
@@ -399,6 +363,42 @@
     {
       "date": "2026-12-10",
       "headline": "Huawei Deploys Intelligent Distribution Solution to Expand Digital Control Over African Power Grids"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "White House Issues NSPM-19 Mandating Federal Cyber Overhaul Against Advanced AI Threats"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "AI-Assisted Cyber Wave Paralyzes State Systems Prompting Maryland Emergency Declaration"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Trump and Zelensky Announce Major Ukraine Ceasefire Windows and Record Prisoner Exchange"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Houthis Threaten Riyadh and Jeddah Port Prompting Saudi Crown Prince to Skip G20 Summit"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "US Presses Cuban Leadership to Accept Exile in Türkiye Under Threat of Military Intervention"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "DOE and NSF Inaugurate World-Leading Vera C. Rubin Observatory in Chile"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "China Deploys Open-Compute FlagOS Network Connecting African Universities to AI Supercomputers"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Anthropic Elevates Catastrophic AI Risk Rating to Uncertain Amid Infrastructure Pause"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Syria Demands New Israeli Government Withdraw from Southern Buffer Zone"
     }
   ]
 }
