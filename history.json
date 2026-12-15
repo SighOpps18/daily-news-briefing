@@ -1,38 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-11-30",
-      "headline": "South Korea Revokes Martial Law Following Unanimous Parliamentary Vote"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "Commerce Department Imposes Comprehensive Export Curbs on Advanced Chinese AI Fabs"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "Syrian Opposition Forces Seize Aleppo in Dramatic Collapse of Government Frontlines"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "CISA and FBI Detail Severe Salt Typhoon Telecom Infiltration and Router Compromises"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "OpenAI Previews Frontier o3 Reasoning Model with Record Benchmark Breakthroughs"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "NASA Europa Clipper Adjusts Trajectory for Crucial Earth Gravity Assist"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "Turkish Research Vessel Oruç Reis Completes Somali Survey and Deploys to Pakistan"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "Huawei Unveils Continental AI Data Center Blueprint Across African Telecom Networks"
-    },
-    {
       "date": "2026-12-02",
       "headline": "CISA Alerts Federal Agencies to Machine-Speed Breaches from Agentic Offensive AI Frameworks"
     },
@@ -403,6 +371,30 @@
     {
       "date": "2026-12-13",
       "headline": "Israel Launches Oct. 7 State Commission as Raids Uncover Cross-Border Syrian Arms Ring"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "U.S. Imposes Worldwide Export Controls on Backside Power Delivery Semiconductor Tools"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Global Law Enforcement Coalition Dismantles Akira Ransomware Infrastructure"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Huawei Expands Enterprise AI Agent and Cloud Architecture Across Southern Africa"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Webb Telescope Detects Candidate Exomoons Orbiting Rogue Giant STORM 58"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Sudan Paramilitary Forces Push Beyond Fallen El Fasher to Besiege Strategic Hub of El-Obeid"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Turkish Navy Details Operational UAV Carrier Doctrine Aboard TCG Anadolu"
     }
   ]
 }
