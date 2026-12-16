@@ -1,34 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-12-02",
-      "headline": "CISA Alerts Federal Agencies to Machine-Speed Breaches from Agentic Offensive AI Frameworks"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Turkey Formally Agrees to Abandon Russian S-400 Systems to Secure US F-35 Fighter Fleet"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Anthropic Reveals Claude Discovered Theoretical Weaknesses in Post-Quantum Cryptography"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "South Africa and China Finalize Framework for Joint AI Innovation and Talent Centre"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Northrop Grumman Cygnus XL Berths at ISS Delivering Record Five-Ton Cargo Load"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Saudi Arabia and Qatar Ink Bilateral Defense Cooperation Pact Amid Regional Turmoil"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Sudan Conflict Triggers Mass Displacement of 137,000 Civilians Across Blue Nile State"
-    },
-    {
       "date": "2026-12-03",
       "headline": "NASA Delays Artemis II and Artemis III Moon Missions Over Orion Heat Shield Defects"
     },
@@ -427,6 +399,42 @@
     {
       "date": "2026-12-15",
       "headline": "China Deepens East African Footprint with Tanzanian Polytechnic Network Loan"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Bipartisan Coalition of State AGs Sues AI Giants to Halt High-Risk Model Development"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Iran Mobilizes Armed Forces to Break U.S. Naval Blockade in Strait of Hormuz"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Six Nations Sign Historic TRIPP Accords at Miami G20 to Bypass Russia and Iran"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Google DeepMind Debuts Gemini Titanium Cyber AI Restricted to Fairwind Beacon"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Threat Actors Weaponize CVSS 10.0 SAP NetWeaver Flaw to Hijack Enterprise Systems"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Censys Validates TURNTAG Campaign Infiltrating Global Municipal Water Controllers"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "OpenAI Deploys Skydive Agent Enabling Real-Time Autonomous Mac Desktop Control"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "DeepSeek Ships V4.1-Flash-1214 with Native Desktop Agent and Parallel Tool Calling"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Hubble Space Telescope Maps Galactic Bulge to Lay Groundwork for Roman Planet Hunt"
     }
   ]
 }
