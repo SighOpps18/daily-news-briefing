@@ -1,34 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-12-03",
-      "headline": "NASA Delays Artemis II and Artemis III Moon Missions Over Orion Heat Shield Defects"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "FCC Proposes Binding Telecom Cybersecurity Mandates in Wake of Salt Typhoon Intrusions"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Trump Taps David Sacks as White House AI and Cryptocurrency Czar"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "South Korean Parliament Moves to Impeach President Yoon as Defense Minister Resigns"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Syrian Opposition Forces Capture Strategic City of Hama as Government Defenses Collapse"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "US Backs Cassava Technologies with Ninety Million Dollar Round to Counter Chinese Digital Infrastructure"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Türkiye's National Security Council Mobilizes Border Security as Syrian Lines Collapse"
-    },
-    {
       "date": "2026-12-04",
       "headline": "Syrian Rebels Capture Damascus as Bashar al-Assad Flees to Moscow"
     },
@@ -435,6 +407,34 @@
     {
       "date": "2026-12-16",
       "headline": "Hubble Space Telescope Maps Galactic Bulge to Lay Groundwork for Roman Planet Hunt"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Google Scraps Search AI Mandate for Schools in Landmark $1B FTC Settlement"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Self-Propagating Worm Weaponizes Critical NemesIIS Zero-Day Across Windows Servers"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "G20 Miami Summit Adopts Doral Declaration Abandoning Multilateral Climate Targets"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Bipartisan Congressional Revolt Threatens Turkish F-35 Deal Over S-400 Transfer"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Deadly Israeli Artillery Shelling Kills Four UN Peacekeepers in Southern Syria"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Foreign Minister Fidan Demands Black Sea Moratorium as Ship Strikes Reach 69"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "NSF Awards $17.5M to Advance Next-Generation IceCube-Gen2 Neutrino Observatory"
     }
   ]
 }
