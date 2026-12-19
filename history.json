@@ -1,70 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-12-04",
-      "headline": "Syrian Rebels Capture Damascus as Bashar al-Assad Flees to Moscow"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Google Unveils Willow Quantum Chip Demonstrating Exponential Error Reduction"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Israel Crosses Syrian Buffer Zone and Strikes Strategic Military Arsenals"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "French Government Collapses After Michel Barnier Ousted in Landmark No-Confidence Vote"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Turkish-Backed Forces Seize Tel Rifaat and Manbij Under Operation Dawn of Freedom"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Romania Annuls Presidential Election Over Coordinated Russian Cyber Infiltration"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "South Korean President Yoon Survives Impeachment Vote Following Ruling Party Boycott"
-    },
-    {
-      "date": "2026-12-05",
-      "headline": "China Deploys Largest Naval and Air Armada Around Taiwan Since 1996"
-    },
-    {
-      "date": "2026-12-05",
-      "headline": "US Military Strikes Over 75 ISIS Targets Across Syria to Prevent Terrorist Resurgence"
-    },
-    {
-      "date": "2026-12-05",
-      "headline": "Apple Launches iOS 18.2 Integrating OpenAI ChatGPT Across Hundreds of Millions of Devices"
-    },
-    {
-      "date": "2026-12-05",
-      "headline": "South Korean Authorities Ban President Yoon from Travel as Police Raid Presidential Complex"
-    },
-    {
-      "date": "2026-12-05",
-      "headline": "Syria Appoints Caretaker Prime Minister Mohammed al-Bashir to Direct State Transition"
-    },
-    {
-      "date": "2026-12-05",
-      "headline": "OpenAI Publicly Releases Sora Generative Video Tool to Paid Subscribers"
-    },
-    {
-      "date": "2026-12-05",
-      "headline": "Russia Solicits Turkish Diplomatic Support to Facilitate Military Evacuation from Syria"
-    },
-    {
-      "date": "2026-12-05",
-      "headline": "Critical Cleo File Transfer Vulnerability Exploited in Active Corporate Ransomware Wave"
-    },
-    {
-      "date": "2026-12-05",
-      "headline": "China Mobile International and Telecom Egypt Sign Strategic Subsea Cable Agreement"
-    },
-    {
       "date": "2026-12-06",
       "headline": "South Korean Parliament Votes to Impeach President Yoon in Second Ballot"
     },
@@ -435,6 +371,42 @@
     {
       "date": "2026-12-17",
       "headline": "NSF Awards $17.5M to Advance Next-Generation IceCube-Gen2 Neutrino Observatory"
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "Cisco Discloses Actively Exploited CVSS 10.0 Remote Code Execution Zero-Day"
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "Two Tankers Explode in Strait of Hormuz as Iran Expands Operations Beyond Gulf"
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "Kremlin FSB Unit Center 16 Shifts Doctrine to Destructive Attacks on Western Grids"
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "NASA Roman Space Telescope Delivers First High-Resolution Cosmic Panoramas"
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "Syria and Nepal Demand Independent UN Inquiry as Security Council Renews UNDOF"
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "Financial Probe Reveals Türkiye Supplied 75 Percent of Iranian Gold Imports"
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "China Mobile Completes Core Infrastructure for Trans-Continental 2Africa Cable"
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "UN Warns Sudan War Risks Regional Contagion as Battles Flare on Ethiopian Border"
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "Senior Google AI Safety Engineer Resigns Over Accelerated Autonomous Deployment"
     }
   ]
 }
