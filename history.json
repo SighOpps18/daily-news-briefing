@@ -1,38 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-12-06",
-      "headline": "South Korean Parliament Votes to Impeach President Yoon in Second Ballot"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "Google Launches Gemini 2.0 Flash to Pioneer Agentic Multimodal AI"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "CISA and EPA Direct Water Utilities to Disconnect Internet-Exposed Control Systems"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "DeepSeek Debuts VL2 Model Family Advancing Open-Weight Multimodal Efficiency"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "Türkiye Reopens Damascus Embassy to Anchor Influence in Post-Assad Syria"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "United States and Global Partners Issue Aqaba Declaration on Syrian Governance"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "Huawei Deploys Nigeria's First Hyperscale Local Cloud Facility"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "NASA Lucy Spacecraft Executes Low-Altitude Earth Slingshot En Route to Jupiter Trojans"
-    },
-    {
       "date": "2026-12-07",
       "headline": "SoftBank Pledges $100 Billion US Investment to Accelerate AI and Tech Infrastructure"
     },
@@ -407,6 +375,42 @@
     {
       "date": "2026-12-19",
       "headline": "Senior Google AI Safety Engineer Resigns Over Accelerated Autonomous Deployment"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Senate Sinks $1.15T Defense Bill Over Iran War, Halting 65-Year Passage Streak"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Netanyahu Vows to Topple Eisenkot Government as Violent Protests Shake Tel Aviv"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Node.js Issues Emergency Patch for Critical Memory Corruption Flaw Discovered by AI"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "OpenAI Formally Renounces Autonomous Recursive Self-Improvement in Policy Shift"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "CISA Orders Federal Agencies to Remediate Actively Exploited PingAM Zero-Day"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "EU Bars Türkiye from Borrowing Under €150 Billion SAFE Defense Fund"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Kenya Submits Strategic AI Requests to China-Led WAICO Council in Shanghai"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "BepiColombo Achieves Historic Dual-Spacecraft Separation into Mercury Orbit"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "NASA Twin ESCAPADE Spacecraft Complete Earth Slingshot Toward Mars"
     }
   ]
 }
