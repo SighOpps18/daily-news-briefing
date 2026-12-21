@@ -1,34 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-12-07",
-      "headline": "SoftBank Pledges $100 Billion US Investment to Accelerate AI and Tech Infrastructure"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Canadian Government Plunges into Crisis as Deputy Prime Minister Freeland Abruptly Resigns"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Pentagon Enforces Binding CMMC 2.0 Cybersecurity Standard Across Defense Industrial Base"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "China Deploys Inaugural Batch of SatNet Megaconstellation on Heavy-Lift Long March 5B"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Israel Approves Plan to Double Golan Heights Settler Population Following Syrian Collapse"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Türkiye Offers Military Training for Post-Assad Syrian Army While Threatening Kurdish YPG Forces"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "South Korean Constitutional Court Convenes on Yoon Impeachment as Criminal Rebellion Probe Expands"
-    },
-    {
       "date": "2026-12-08",
       "headline": "US Indicts Executives in Multi-Billion-Dollar Scheme Diverting Nvidia AI Chips to China"
     },
@@ -411,6 +383,46 @@
     {
       "date": "2026-12-20",
       "headline": "NASA Twin ESCAPADE Spacecraft Complete Earth Slingshot Toward Mars"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Suspected U.S. Drone Strike Kills Four on Iraq's Strategic Highway 6"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "AI-Hulud Worm Infiltrates 400 Repositories via AI Agent Configuration Files"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "CISA Issues ICS Alerts on Unpatched Flaws in Critical Remote Grid Controllers"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Targeted Car Bombing Kills Defense Technology Researchers West of Tehran"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Erdoğan Vows Retaliation if EU Excludes Türkiye from Industry Framework"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Ankara Formally Formulates Mecca Defense Pact as Indigenous Security Pillar"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "FRN Rebels Seize Strategic Town of Sange in Advance Toward Uvira"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "MSF Condemns Drone Strike on Darfur Market and Football Pitch Killing 43"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "MTN and Huawei Deepen Alliance for Autonomous AI Network Operations Across Africa"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Webb Telescope Identifies Cosmic Little Red Dots as Infant Globular Clusters"
     }
   ]
 }
