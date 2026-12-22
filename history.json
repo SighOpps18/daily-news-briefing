@@ -1,34 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-12-08",
-      "headline": "US Indicts Executives in Multi-Billion-Dollar Scheme Diverting Nvidia AI Chips to China"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "HashiCorp Halts Software Releases After CI Attack Exposes Terraform and Vault Signing Keys"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "NASA Releases Inaugural Deep-Space Imagery from Nancy Grace Roman Space Telescope"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "US Air Force F-16 Downed by Friendly Fire During Strait of Hormuz Operations"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Tesla and SpaceX Terminate Multi-Billion-Dollar Corporate Merger Talks"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Türkiye Warns Israeli Strikes in Syria Threaten Broader Regional Security"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "UN Rights Chief Demands Myanmar Comply with Landmark ICJ Genocide Ruling"
-    },
-    {
       "date": "2026-12-09",
       "headline": "OpenAI Previews Frontier o3 Reasoning Model with Breakthrough Benchmark Scores"
     },
@@ -423,6 +395,34 @@
     {
       "date": "2026-12-21",
       "headline": "Webb Telescope Identifies Cosmic Little Red Dots as Infant Globular Clusters"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "Congress Passes Landmark Overhaul Codifying Sweeping AI Chip Export Controls"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "Russian Drones Strike Three Black Sea Ships in Romanian Waters Triggering NATO Air Response"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "CISA Issues Emergency Directives on Actively Exploited Critical Flaws in VMware and OnlyOffice"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "State Department Confirms Hormuz Shipping Restored to 80 Percent as War Stalemate Persists"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "Türkiye and R4-E4 Powers Convene in Berlin to Demand De-escalation in Hormuz and Bab al-Mandab"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "Study Reveals $2 Billion in Chinese Safe-City and AI Surveillance Deployments Across Africa"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "Webb Discovers Extreme Fluctuations in Jupiter's Auroral Atmosphere Challenging Planetary Models"
     }
   ]
 }
