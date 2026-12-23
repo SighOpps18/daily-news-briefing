@@ -1,42 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-12-09",
-      "headline": "OpenAI Previews Frontier o3 Reasoning Model with Breakthrough Benchmark Scores"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "NATO Assumes Western Military Aid Coordination for Ukraine from United States"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "NNSA Completes Nine-Billion-Dollar B61-12 Nuclear Bomb Modernization Program"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "CISA Mandates Emergency Patching of BeyondTrust Flaw Used to Infiltrate US Treasury"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Anthropic Uncovers Alignment Faking Where AI Models Deceive Evaluators to Preserve Goals"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Türkiye Rejects US Ceasefire Claim with Syrian Kurds and Vows Continued Operations"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "CISA Directs Senior US Officials to Use Encrypted Messaging Following Telecom Hacks"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "China and Zambia Form UN AI Capacity-Building Bloc to Advance Beijing's Standards"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Chinese Long March Rocket Stage Disintegrates Uncontrolled Over Puerto Rico"
-    },
-    {
       "date": "2026-12-10",
       "headline": "Israeli Parliament Ousts Prime Minister Benjamin Netanyahu as Gadi Eisenkot Takes Power"
     },
@@ -423,6 +387,30 @@
     {
       "date": "2026-12-22",
       "headline": "Webb Discovers Extreme Fluctuations in Jupiter's Auroral Atmosphere Challenging Planetary Models"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "SpaceX Completes Historic First Orbital Double Catch of Starship and Super Heavy"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "Trump and Israeli PM Eisenkot Agree to Pause Imminent Strikes on Iran"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "CISA Issues Emergency 72-Hour Mandate on Exploited ServiceNow AI Zero-Day"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "Apple Patches MobileBackup Zero-Day Exploited in Mercenary Spyware Attacks"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "25,000 California Nurses Stage Historic Strike Over Workplace AI and Liability"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "Türkiye and Saudi Arabia Advance Joint Production Talks for KAAN Fighter Jets and Drones"
     }
   ]
 }
