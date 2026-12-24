@@ -1,34 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-12-10",
-      "headline": "Israeli Parliament Ousts Prime Minister Benjamin Netanyahu as Gadi Eisenkot Takes Power"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Pentagon Accelerates Space Interceptor Program Following China's Orbital Missile Defense Test"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "US Air Force Restricts Platform One Software Factory After Discovery of Chinese Military-Linked Code"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "CISA and Regulators Mandate Emergency Patching for Actively Exploited NemesIIS Zero-Day"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Bipartisan Lawmakers Challenge White House Plan to Reintegrate Türkiye into F-35 Jet Program"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Anthropic Bans Cryptographic Exploits in Claude as Industry Petitions for Binding AI Laws"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Huawei Deploys Intelligent Distribution Solution to Expand Digital Control Over African Power Grids"
-    },
-    {
       "date": "2026-12-11",
       "headline": "White House Issues NSPM-19 Mandating Federal Cyber Overhaul Against Advanced AI Threats"
     },
@@ -411,6 +383,26 @@
     {
       "date": "2026-12-23",
       "headline": "Türkiye and Saudi Arabia Advance Joint Production Talks for KAAN Fighter Jets and Drones"
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "Singapore Files Criminal Charges Against Megaspeed in Global AI Chip Smuggling Ring"
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "Türkiye Formally Begins Relinquishing Russian S-400s to Clear U.S. F-35 Acquisition"
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "Canadian Banks Impose Cash Caps Following Central Bank Advisory on AI Cyberattacks"
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "Pakistan and Afghan Taliban Exchange Direct Cross-Border Airstrikes After Mine Ambush"
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "Russian Missile Waves Batter Kyiv Ahead of Truce, Striking Canadian Diplomatic Post"
     }
   ]
 }
