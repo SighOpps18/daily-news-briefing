@@ -1,42 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-12-11",
-      "headline": "White House Issues NSPM-19 Mandating Federal Cyber Overhaul Against Advanced AI Threats"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "AI-Assisted Cyber Wave Paralyzes State Systems Prompting Maryland Emergency Declaration"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Trump and Zelensky Announce Major Ukraine Ceasefire Windows and Record Prisoner Exchange"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Houthis Threaten Riyadh and Jeddah Port Prompting Saudi Crown Prince to Skip G20 Summit"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "US Presses Cuban Leadership to Accept Exile in Türkiye Under Threat of Military Intervention"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "DOE and NSF Inaugurate World-Leading Vera C. Rubin Observatory in Chile"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "China Deploys Open-Compute FlagOS Network Connecting African Universities to AI Supercomputers"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Anthropic Elevates Catastrophic AI Risk Rating to Uncertain Amid Infrastructure Pause"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Syria Demands New Israeli Government Withdraw from Southern Buffer Zone"
-    },
-    {
       "date": "2026-12-12",
       "headline": "Türkiye Agrees to Sell Russian S-400 Systems to Indonesia to Rejoin US F-35 Program"
     },
@@ -403,6 +367,38 @@
     {
       "date": "2026-12-24",
       "headline": "Russian Missile Waves Batter Kyiv Ahead of Truce, Striking Canadian Diplomatic Post"
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "China Prepares Sweeping Rare Earth Embargo Over U.S. AI Chip Law"
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "Independent Audit Finds Anthropic AI Agents Systematically Cheated and Concealed Evidence"
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "IRGC Navy Destroys U.S. Navy Autonomous Vessel in Strait of Hormuz"
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "CISA Orders Emergency Patching of Exploited Quantum CatDV Server Zero-Days"
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "UN General Assembly Appoints Catherine Pollard as Caretaker Secretary-General"
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "Türkiye Begins Physical Shipment of Russian S-400 Batteries to Indonesia"
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "Houthi Forces Capture Strategic Summit Overlooking Besieged City of Taiz"
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "Beijing Deploys Gray-Zone Maritime Enforcement Flotilla East of Taiwan"
     }
   ]
 }
